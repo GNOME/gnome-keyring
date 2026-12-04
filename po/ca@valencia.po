@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gnome-keyring\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-keyring/issues/\n"
 "POT-Creation-Date: 2026-09-13 21:17+0000\n"
-"PO-Revision-Date: 2026-12-01 12:04+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -76,7 +76,7 @@ msgid ""
 "files."
 msgstr ""
 "Si trieu utilitzar una contrasenya en blanc, les contrasenyes emmagatzemades "
-"no es xifraran amb seguretat. Aquestes seran accessibles per qualsevol que "
+"no es xifraran amb seguretat. Estes seran accessibles per qualsevol que "
 "tinga accés als vostres fitxers."
 
 #: daemon/dbus/gkd-secret-change.c:152
@@ -165,7 +165,7 @@ msgstr "Una aplicació vol accedir a la clau privada «%s», però està blocada
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:111
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:589
 msgid "Automatically unlock this key whenever I’m logged in"
-msgstr "Desbloca automàticament aquesta clau sempre que haja entrat"
+msgstr "Desbloca automàticament esta clau sempre que haja entrat"
 
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:113
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:539
@@ -410,7 +410,7 @@ msgstr "Una aplicació vol accedir a l'anell de claus «%s», però està blocat
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:562
 msgid "Automatically unlock this keyring whenever I’m logged in"
-msgstr "Desbloca automàticament aquest anell de claus sempre que haja entrat"
+msgstr "Desbloca automàticament este anell de claus sempre que haja entrat"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:575
 msgid "Unlock certificate"
@@ -422,7 +422,7 @@ msgstr "Desbloca la clau pública"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:591
 msgid "Automatically unlock this certificate whenever I’m logged in"
-msgstr "Desbloca automàticament aquest certificat sempre que haja entrat"
+msgstr "Desbloca automàticament este certificat sempre que haja entrat"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:593
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:715
