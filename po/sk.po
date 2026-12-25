@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-keyring\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-keyring/issues/\n"
-"POT-Creation-Date: 2025-02-14 00:56+0000\n"
+"POT-Creation-Date: 2026-09-13 21:17+0000\n"
 "PO-Revision-Date: 2026-04-22 14:26+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
@@ -120,11 +120,11 @@ msgstr "Modul PKCS#11 zväzku kľúčov GNOME"
 
 #: daemon/gnome-keyring-secrets.desktop.in.in:3
 msgid "Secret Storage Service"
-msgstr "Služba utajeného úložiska"
+msgstr "Služba úložiska dôverných údajov"
 
 #: daemon/gnome-keyring-secrets.desktop.in.in:4
 msgid "GNOME Keyring: Secret Service"
-msgstr "Služba utajenia zväzku kľúčov GNOME"
+msgstr "GNOME Keyring: služba dôverných údajov"
 
 #: daemon/gnome-keyring-ssh.desktop.in.in:3
 msgid "SSH Key Agent"
@@ -132,10 +132,10 @@ msgstr "Agent kľúčov SSH"
 
 #: daemon/gnome-keyring-ssh.desktop.in.in:4
 msgid "GNOME Keyring: SSH Agent"
-msgstr "SSH agent zväzku kľúčov GNOME"
+msgstr "GNOME Keyring: agent SSH"
 
 #. TRANSLATORS: This is the display label for the login keyring
-#: daemon/login/gkd-login.c:162
+#: daemon/login/gkd-login.c:165
 msgid "Login"
 msgstr "Prihlásenie"
 
@@ -144,7 +144,7 @@ msgstr "Prihlásenie"
 #: pkcs11/wrap-layer/gkm-wrap-login.c:345
 #, c-format
 msgid "Unlock password for: %s"
-msgstr "Odomknúť heslo pre: %s"
+msgstr "Heslo na odomknutie: %s"
 
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:100
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:573
@@ -160,8 +160,7 @@ msgstr "Zadajte heslo na odomknutie súkromného kľúča"
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:604
 #, c-format
 msgid "An application wants access to the private key “%s”, but it is locked"
-msgstr ""
-"Aplikácia požaduje prístup k súkromnému kľúču „%s“, ten je ale uzamknutý"
+msgstr "Aplikácia požaduje prístup k súkromnému kľúču „%s“, ale ten je uzamknutý"
 
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:111
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:589
@@ -213,7 +212,7 @@ msgstr "čaká sa na zámok (držaný %d%s) %s...\n"
 
 #: egg/dotlock.c:1085
 msgid "(deadlock?) "
-msgstr "(zaseknutie?) "
+msgstr "(vzájomné zablokovanie?) "
 
 #: egg/dotlock.c:1124
 #, c-format
@@ -277,7 +276,7 @@ msgstr "Krajina"
 
 #: egg/egg-oid.c:72
 msgid "Locality"
-msgstr "Oblasť"
+msgstr "Lokalita"
 
 #: egg/egg-oid.c:74
 msgid "State"
@@ -314,7 +313,7 @@ msgstr "Iniciály"
 # MČ: http://www.alvestrand.no/objectid/2.5.4.44.html
 #: egg/egg-oid.c:90
 msgid "Generation Qualifier"
-msgstr "Kvalifikátor vytvorenia"
+msgstr "Označenie generácie"
 
 # MČ: http://www.alvestrand.no/objectid/2.5.4.46.html
 #: egg/egg-oid.c:92
@@ -388,15 +387,13 @@ msgstr "Odomknúť prihlasovací zväzok kľúčov"
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:706
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1186
 msgid "Authentication required"
-msgstr "Vyžadované overenie totožnosti"
+msgstr "Vyžaduje sa overenie totožnosti"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:533
 msgid ""
 "The password you use to log in to your computer no longer matches that of "
 "your login keyring."
-msgstr ""
-"Heslo použité na prihlásenie ku vášmu počítaču sa už nezhoduje s tým ku "
-"prihlasovaciemu zväzku kľúčov."
+msgstr "Heslo, ktorým sa prihlasujete do počítača, sa už nezhoduje s heslom prihlasovacieho zväzku kľúčov."
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:535
 msgid ""
@@ -411,7 +408,7 @@ msgstr "Odomknúť zväzok kľúčov"
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:556
 #, c-format
 msgid "An application wants access to the keyring “%s”, but it is locked"
-msgstr "Aplikácia požaduje prístup ku zväzku kľúčov „%s“, ten je ale uzamknutý"
+msgstr "Aplikácia požaduje prístup k zväzku kľúčov „%s“, ale ten je uzamknutý"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:562
 msgid "Automatically unlock this keyring whenever I’m logged in"
@@ -440,25 +437,24 @@ msgstr "Automaticky odomknúť zakaždým, keď sa prihlásim"
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:607
 #, c-format
 msgid "An application wants access to the certificate “%s”, but it is locked"
-msgstr "Aplikácia požaduje prístup k certifikátu „%s“, ten je ale uzamknutý"
+msgstr "Aplikácia požaduje prístup k certifikátu „%s“, ale ten je uzamknutý"
 
 #. TRANSLATORS: The public key is locked
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:610
 #, c-format
 msgid "An application wants access to the public key “%s”, but it is locked"
-msgstr ""
-"Aplikácia požaduje prístup k verejnému kľúču „%s“, ten je ale uzamknutý"
+msgstr "Aplikácia požaduje prístup k verejnému kľúču „%s“, ale ten je uzamknutý"
 
 #. TRANSLATORS: The object '%s' is locked
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:613
 #, c-format
 msgid "An application wants access to “%s”, but it is locked"
-msgstr "Aplikácia požaduje prístup k objektu „%s“, ten je ale uzamknutý"
+msgstr "Aplikácia požaduje prístup k objektu „%s“, ale ten je uzamknutý"
 
 #. Build up the prompt
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:705
 msgid "Unlock certificate/key storage"
-msgstr "Odomknúť úložisko certifikátov/kľúčov"
+msgstr "Odomknúť úložisko certifikátov a kľúčov"
 
 #. TRANSLATORS: The storage is locked, and needs unlocking before the application can use it.
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:709
@@ -466,9 +462,7 @@ msgstr "Odomknúť úložisko certifikátov/kľúčov"
 msgid ""
 "An application wants access to the certificate/key storage “%s”, but it is "
 "locked"
-msgstr ""
-"Aplikácia požaduje prístup k úložisku certifikátov/kľúčov „%s“, to je ale "
-"uzamknuté"
+msgstr "Aplikácia požaduje prístup k úložisku certifikátov a kľúčov „%s“, ale to je uzamknuté"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1067
 msgid "New Password Required"
@@ -483,8 +477,7 @@ msgstr "Je potrebné nové heslo"
 msgid ""
 "In order to prepare “%s” for storage of certificates or keys, a password is "
 "required"
-msgstr ""
-"Pri príprave „%s“ na ukladanie certifikátov alebo kľúčov je vyžadované heslo"
+msgstr "Na prípravu úložiska „%s“ na ukladanie certifikátov alebo kľúčov je potrebné heslo"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1185
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1216
@@ -494,7 +487,7 @@ msgstr "Zmeniť heslo"
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1188
 #, c-format
 msgid "To change the password for “%s”, the original password is required"
-msgstr "Ku zmene hesla pre „%s“ je vyžadované pôvodné heslo"
+msgstr "Na zmenu hesla pre „%s“ je potrebné pôvodné heslo"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1217
 msgid "Change password"
@@ -503,7 +496,7 @@ msgstr "Zmeniť heslo"
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1219
 #, c-format
 msgid "Type a new password for “%s”"
-msgstr "Napíšte nové heslo pre „%s“"
+msgstr "Zadajte nové heslo pre „%s“"
 
 #: tool/gkr-tool.c:100
 #, c-format
@@ -517,7 +510,7 @@ msgstr "príkazy: "
 #. Translators: keep same length as translated message "commands: "
 #: tool/gkr-tool.c:106
 msgid "          "
-msgstr "         "
+msgstr "          "
 
 #~ msgid "Enter password to unlock your login keyring"
 #~ msgstr "Zadajte heslo na odomknutie prihlasovacieho zväzku kľúčov"
