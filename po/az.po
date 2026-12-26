@@ -2,21 +2,22 @@
 # This file is distributed under the same license as the gnome-keyring package.
 # Copyright (C) 2004 Mətin Əmirov.
 # Mətin Əmirov <metin@karegen.com>, 2003, 2004.
+#  Nicat Xalid <nicat.m@pm.me>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-keyring.HEAD.az\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-keyring/issues/\n"
 "POT-Creation-Date: 2026-09-13 21:17+0000\n"
-"PO-Revision-Date: 2026-11-15 21:19+0400\n"
-"Last-Translator: Nicat Xalid <nicat.m@pm.me>\n"
-"Language-Team: Azerbaijani Turkish <translation-team-"
-"az@lists.sourceforge.net>\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.10\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. TRANSLATORS: This is the label for an keyring created without a label
 #: daemon/dbus/gkd-secret-change.c:84 daemon/dbus/gkd-secret-change.c:120
@@ -31,7 +32,7 @@ msgstr "Adsız"
 #: daemon/dbus/gkd-secret-change.c:89
 #, c-format
 msgid "Enter the old password for the “%s” keyring"
-msgstr ""
+msgstr "“%s” açar dəsti üçün köhnə şifrəni daxil edin"
 
 #: daemon/dbus/gkd-secret-change.c:93
 #, c-format
@@ -39,9 +40,12 @@ msgid ""
 "An application wants to change the password for the “%s” keyring. Enter the "
 "old password for it."
 msgstr ""
+"Tətbiq “%s” açar dəstinin şifrəsini dəyişmək istəyir. Onun köhnə şifrəsini "
+"daxil edin."
 
 #: daemon/dbus/gkd-secret-change.c:99 daemon/dbus/gkd-secret-change.c:135
-#: daemon/dbus/gkd-secret-change.c:146 pkcs11/wrap-layer/gkm-wrap-prompt.c:1079
+#: daemon/dbus/gkd-secret-change.c:146
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1079
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1192
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1227
 msgid "Continue"
@@ -50,14 +54,16 @@ msgstr "Davam et"
 #: daemon/dbus/gkd-secret-change.c:125
 #, c-format
 msgid "Choose a new password for the “%s” keyring"
-msgstr ""
+msgstr "“%s” açar dəsti üçün yeni şifrə seçin"
 
 #: daemon/dbus/gkd-secret-change.c:129
 #, c-format
 msgid ""
-"An application wants to change the password for the “%s” keyring. Choose the "
-"new password you want to use for it."
+"An application wants to change the password for the “%s” keyring. Choose the"
+" new password you want to use for it."
 msgstr ""
+"Tətbiq “%s” açar dəstinin şifrəsini dəyişmək istəyir. Onun üçün istifadə "
+"etmək istədiyiniz yeni şifrəni seçin."
 
 #: daemon/dbus/gkd-secret-change.c:142 daemon/dbus/gkd-secret-create.c:94
 msgid "Store passwords unencrypted?"
@@ -69,14 +75,17 @@ msgid ""
 "safely encrypted. They will be accessible by anyone with access to your "
 "files."
 msgstr ""
+"Boş şifrə istifadə etməyi seçsəniz, saxlanılmış şifrələriniz təhlükəsiz "
+"şəkildə şifrələnməyəcək. Fayllarınıza girişi olan hər kəs onları görə "
+"biləcək."
 
 #: daemon/dbus/gkd-secret-change.c:152
 msgid "The original password was incorrect"
-msgstr "Orijinal şifrə səhv idi"
+msgstr "İlkin şifrə yanlış idi"
 
 #: daemon/dbus/gkd-secret-change.c:348
 msgid "Change Keyring Password"
-msgstr ""
+msgstr "Açar dəsti şifrəsini dəyiş"
 
 #: daemon/dbus/gkd-secret-create.c:80
 #, c-format
@@ -84,44 +93,46 @@ msgid ""
 "An application wants to create a new keyring called “%s”. Choose the "
 "password you want to use for it."
 msgstr ""
+"Tətbiq “%s” adlı yeni açar dəsti yaratmaq istəyir. Onun üçün istifadə etmək "
+"istədiyiniz şifrəni seçin."
 
 #: daemon/dbus/gkd-secret-create.c:84
 msgid "Choose password for new keyring"
-msgstr "Yeni şifrə kisəsi üçün şifrəni seçin"
+msgstr "Yeni açar dəsti üçün şifrə seçin"
 
 #: daemon/dbus/gkd-secret-create.c:309
 msgid "New Keyring Password"
-msgstr "Yeni Şifrə Kisəsi Şifrəsi"
+msgstr "Yeni açar dəstinin şifrəsi"
 
 #. TRANSLATORS: '%s' is an application id, for example "org.gnome.Maps"
 #: daemon/dbus/gkd-secret-portal.c:382
 #, c-format
 msgid "Application key for %s"
-msgstr "%s üçün tətbiqetmə açarı"
+msgstr "%s üçün tətbiq açarı"
 
 #: daemon/gnome-keyring-pkcs11.desktop.in.in:3
 msgid "Certificate and Key Storage"
-msgstr "Sertifikat və açar saxlancı"
+msgstr "Sertifikat və açar anbarı"
 
 #: daemon/gnome-keyring-pkcs11.desktop.in.in:4
 msgid "GNOME Keyring: PKCS#11 Component"
-msgstr ""
+msgstr "GNOME açar dəsti: PKCS#11 komponenti"
 
 #: daemon/gnome-keyring-secrets.desktop.in.in:3
 msgid "Secret Storage Service"
-msgstr "Gizli saxlanc servisi"
+msgstr "Sirr anbarı xidməti"
 
 #: daemon/gnome-keyring-secrets.desktop.in.in:4
 msgid "GNOME Keyring: Secret Service"
-msgstr ""
+msgstr "GNOME açar dəsti: Sirr xidməti"
 
 #: daemon/gnome-keyring-ssh.desktop.in.in:3
 msgid "SSH Key Agent"
-msgstr ""
+msgstr "SSH açar agenti"
 
 #: daemon/gnome-keyring-ssh.desktop.in.in:4
 msgid "GNOME Keyring: SSH Agent"
-msgstr ""
+msgstr "GNOME açar dəsti: SSH agenti"
 
 #. TRANSLATORS: This is the display label for the login keyring
 #: daemon/login/gkd-login.c:165
@@ -133,28 +144,28 @@ msgstr "Giriş"
 #: pkcs11/wrap-layer/gkm-wrap-login.c:345
 #, c-format
 msgid "Unlock password for: %s"
-msgstr ""
+msgstr "%s üçün kilidi açma şifrəsi"
 
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:100
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:573
 msgid "Unlock private key"
-msgstr "Məxfi açarın kilidini aç"
+msgstr "Gizli açarın kilidini aç"
 
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:101
 msgid "Enter password to unlock the private key"
-msgstr ""
+msgstr "Gizli açarın kilidini açmaq üçün şifrəni daxil edin"
 
 #. TRANSLATORS: The private key is locked
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:104
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:604
 #, c-format
 msgid "An application wants access to the private key “%s”, but it is locked"
-msgstr ""
+msgstr "Tətbiq “%s” gizli açarına giriş istəyir, lakin o, kilidlidir"
 
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:111
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:589
 msgid "Automatically unlock this key whenever I’m logged in"
-msgstr ""
+msgstr "Daxil olduğum müddətdə bu açarın kilidini avtomatik aç"
 
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:113
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:539
@@ -169,22 +180,22 @@ msgstr "Kilidi aç"
 #: daemon/ssh-agent/gkd-ssh-agent-interaction.c:116
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:684
 msgid "The unlock password was incorrect"
-msgstr ""
+msgstr "Kilidi açma şifrəsi yanlış idi"
 
 #: egg/dotlock.c:668
 #, c-format
 msgid "failed to create temporary file `%s': %s\n"
-msgstr ""
+msgstr "`%s' müvəqqəti faylını yaratmaq mümkün olmadı: %s\n"
 
 #: egg/dotlock.c:718
 #, c-format
 msgid "error writing to `%s': %s\n"
-msgstr ""
+msgstr "`%s' faylına yazılarkən xəta baş verdi: %s\n"
 
 #: egg/dotlock.c:782
 #, c-format
 msgid "can't create `%s': %s\n"
-msgstr ""
+msgstr "`%s' yaradıla bilmir: %s\n"
 
 #. Note: It is unlikley that we get a race here unless a pid is
 #. reused too fast or a new process with the same pid as the one
@@ -192,34 +203,34 @@ msgstr ""
 #: egg/dotlock.c:1048
 #, c-format
 msgid "removing stale lockfile (created by %d)\n"
-msgstr ""
+msgstr "köhnəlmiş kilid faylı silinir (yaradan: %d)\n"
 
 #: egg/dotlock.c:1084
 #, c-format
 msgid "waiting for lock (held by %d%s) %s...\n"
-msgstr ""
+msgstr "kilid gözlənilir (saxlayan: %d%s) %s…\n"
 
 #: egg/dotlock.c:1085
 msgid "(deadlock?) "
-msgstr ""
+msgstr "(qarşılıqlı kilidlənmə?) "
 
 #: egg/dotlock.c:1124
 #, c-format
 msgid "lock `%s' not made: %s\n"
-msgstr ""
+msgstr "`%s' kilidi yaradılmadı: %s\n"
 
 #: egg/dotlock.c:1150
 #, c-format
 msgid "waiting for lock %s...\n"
-msgstr ""
+msgstr "%s kilidi gözlənilir…\n"
 
 #: egg/egg-oid.c:40
 msgid "Domain Component"
-msgstr ""
+msgstr "Domen komponenti"
 
 #: egg/egg-oid.c:42
 msgid "User ID"
-msgstr "İstifadəçi ID-si"
+msgstr "İstifadəçi identifikatoru"
 
 #: egg/egg-oid.c:45
 msgid "Email Address"
@@ -247,7 +258,7 @@ msgstr "Yaşayış ölkəsi"
 
 #: egg/egg-oid.c:64
 msgid "Common Name"
-msgstr ""
+msgstr "Ümumi ad"
 
 #: egg/egg-oid.c:66
 msgid "Surname"
@@ -263,11 +274,11 @@ msgstr "Ölkə"
 
 #: egg/egg-oid.c:72
 msgid "Locality"
-msgstr ""
+msgstr "Yaşayış məntəqəsi"
 
 #: egg/egg-oid.c:74
 msgid "State"
-msgstr "Ştat"
+msgstr "Ştat/vilayət"
 
 #: egg/egg-oid.c:76
 msgid "Street"
@@ -279,7 +290,7 @@ msgstr "Təşkilat"
 
 #: egg/egg-oid.c:80
 msgid "Organizational Unit"
-msgstr ""
+msgstr "Təşkilati bölmə"
 
 #: egg/egg-oid.c:82
 msgid "Title"
@@ -291,23 +302,23 @@ msgstr "Telefon nömrəsi"
 
 #: egg/egg-oid.c:86
 msgid "Given Name"
-msgstr ""
+msgstr "Ad"
 
 #: egg/egg-oid.c:88
 msgid "Initials"
-msgstr ""
+msgstr "İnisiallar"
 
 #: egg/egg-oid.c:90
 msgid "Generation Qualifier"
-msgstr ""
+msgstr "Nəsil təyinedicisi"
 
 #: egg/egg-oid.c:92
 msgid "DN Qualifier"
-msgstr ""
+msgstr "DN təyinedicisi"
 
 #: egg/egg-oid.c:94
 msgid "Pseudonym"
-msgstr ""
+msgstr "Təxəllüs"
 
 #: egg/egg-oid.c:97
 msgid "RSA"
@@ -340,19 +351,19 @@ msgstr "Server kimlik doğrulaması"
 
 #: egg/egg-oid.c:107
 msgid "Client Authentication"
-msgstr "Klient kimlik doğrulaması"
+msgstr "Müştəri kimlik doğrulaması"
 
 #: egg/egg-oid.c:108
 msgid "Code Signing"
-msgstr ""
+msgstr "Kod imzalama"
 
 #: egg/egg-oid.c:109
 msgid "Email Protection"
-msgstr "E-poçt qoruması"
+msgstr "E-poçtun qorunması"
 
 #: egg/egg-oid.c:110
 msgid "Time Stamping"
-msgstr ""
+msgstr "Vaxt möhürü"
 
 #: pkcs11/gkm/gkm-certificate.c:578
 msgid "Unnamed Certificate"
@@ -360,11 +371,11 @@ msgstr "Adsız sertifikat"
 
 #: pkcs11/ssh-store/gkm-ssh-private-key.c:341
 msgid "Couldn’t parse public SSH key"
-msgstr ""
+msgstr "Açıq SSH açarını təhlil etmək mümkün olmadı"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:529
 msgid "Unlock Login Keyring"
-msgstr ""
+msgstr "Giriş açar dəstinin kilidini aç"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:530
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:554
@@ -379,24 +390,27 @@ msgid ""
 "The password you use to log in to your computer no longer matches that of "
 "your login keyring."
 msgstr ""
+"Kompüterinizə daxil olmaq üçün istifadə etdiyiniz şifrə artıq giriş açar "
+"dəstinizin şifrəsi ilə uyğun gəlmir."
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:535
 msgid ""
 "The login keyring did not get unlocked when you logged into your computer."
 msgstr ""
+"Kompüterinizə daxil olduğunuz zaman giriş açar dəstinin kilidi açılmadı."
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:553
 msgid "Unlock Keyring"
-msgstr "Şifrə Kisəsinin Qıfılını Aç"
+msgstr "Açar dəstinin kilidini aç"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:556
 #, c-format
 msgid "An application wants access to the keyring “%s”, but it is locked"
-msgstr ""
+msgstr "Tətbiq “%s” açar dəstinə giriş istəyir, lakin o, kilidlidir"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:562
 msgid "Automatically unlock this keyring whenever I’m logged in"
-msgstr ""
+msgstr "Daxil olduğum müddətdə bu açar dəstinin kilidini avtomatik aç"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:575
 msgid "Unlock certificate"
@@ -408,45 +422,47 @@ msgstr "Açıq açarın kilidini aç"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:591
 msgid "Automatically unlock this certificate whenever I’m logged in"
-msgstr ""
+msgstr "Daxil olduğum müddətdə bu sertifikatın kilidini avtomatik aç"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:593
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:715
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1076
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1225
 msgid "Automatically unlock whenever I’m logged in"
-msgstr ""
+msgstr "Daxil olduğum müddətdə kilidi avtomatik aç"
 
 #. TRANSLATORS: The certificate is locked
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:607
 #, c-format
 msgid "An application wants access to the certificate “%s”, but it is locked"
-msgstr ""
+msgstr "Tətbiq “%s” sertifikatına giriş istəyir, lakin o, kilidlidir"
 
 #. TRANSLATORS: The public key is locked
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:610
 #, c-format
 msgid "An application wants access to the public key “%s”, but it is locked"
-msgstr ""
+msgstr "Tətbiq “%s” açıq açarına giriş istəyir, lakin o, kilidlidir"
 
 #. TRANSLATORS: The object '%s' is locked
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:613
 #, c-format
 msgid "An application wants access to “%s”, but it is locked"
-msgstr ""
+msgstr "Tətbiq “%s” elementinə giriş istəyir, lakin o, kilidlidir"
 
 #. Build up the prompt
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:705
 msgid "Unlock certificate/key storage"
-msgstr ""
+msgstr "Sertifikat/açar anbarının kilidini aç"
 
-#. TRANSLATORS: The storage is locked, and needs unlocking before the application can use it.
+#. TRANSLATORS: The storage is locked, and needs unlocking before the
+#. application can use it.
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:709
 #, c-format
 msgid ""
 "An application wants access to the certificate/key storage “%s”, but it is "
 "locked"
 msgstr ""
+"Tətbiq “%s” sertifikat/açar anbarına giriş istəyir, lakin o, kilidlidir"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1067
 msgid "New Password Required"
@@ -462,6 +478,8 @@ msgid ""
 "In order to prepare “%s” for storage of certificates or keys, a password is "
 "required"
 msgstr ""
+"“%s” anbarını sertifikatların və ya açarların saxlanmasına hazırlamaq üçün "
+"şifrə tələb olunur"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1185
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1216
@@ -471,7 +489,7 @@ msgstr "Şifrəni dəyiş"
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1188
 #, c-format
 msgid "To change the password for “%s”, the original password is required"
-msgstr ""
+msgstr "“%s” üçün şifrəni dəyişmək üçün ilkin şifrə tələb olunur"
 
 #: pkcs11/wrap-layer/gkm-wrap-prompt.c:1217
 msgid "Change password"
@@ -485,7 +503,7 @@ msgstr "“%s” üçün yeni şifrə daxil edin"
 #: tool/gkr-tool.c:100
 #, c-format
 msgid "usage: gnome-keyring command [options]\n"
-msgstr "istifadəsi: gnome-keyring command [seçimlər]\n"
+msgstr "istifadə: gnome-keyring əmr [seçimlər]\n"
 
 #: tool/gkr-tool.c:102
 msgid "commands: "
@@ -494,24 +512,8 @@ msgstr "əmrlər: "
 #. Translators: keep same length as translated message "commands: "
 #: tool/gkr-tool.c:106
 msgid "          "
-msgstr ""
-
-#, fuzzy
-#~ msgid "Enter password to unlock your login keyring"
-#~ msgstr "Yeni şifrə kisəsi üçün şifrəni seçin"
+msgstr "          "
 
 #, c-format
 #~ msgid "Enter password for keyring '%s' to unlock"
 #~ msgstr "Qıfılı açmaq üçün '%s' şifrə kisəsi şifrəsini bildirin"
-
-#, fuzzy
-#~ msgid "Enter password to unlock the public key"
-#~ msgstr "Ön qurğulu şifrə kisəsini açmaq üçün şifrəni bildirin"
-
-#, fuzzy
-#~ msgid "Enter password to unlock"
-#~ msgstr "Qıfılı açmaq üçün '%s' şifrə kisəsi şifrəsini bildirin"
-
-#, fuzzy
-#~ msgid "Change password for secure storage"
-#~ msgstr "Yeni şifrə kisəsi üçün şifrəni seçin"
